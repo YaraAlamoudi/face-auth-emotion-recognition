@@ -64,7 +64,7 @@ idea2_emotion_live.py        Idea 2: live emotion recognition (HCI)
 app_secure_kiosk.py          Idea 1 + Idea 2 combined
 models/                      ONNX models + trained emotion_cnn.keras
 results/                     metrics (.json/.txt) and plots (.png)
-screenshots/                 before/after images from the live demo
+screenshots/                 before/after images (Unsplash test photos + LFW)
 ```
 
 ## Ethics and privacy

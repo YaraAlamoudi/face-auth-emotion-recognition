@@ -1,7 +1,7 @@
 # Secure, Emotion-Aware Face Interface
 ### BSCS 4388 Computer Vision: Final Project, Biometrics and Security
 
-**Team:** Yara Alamoudi(2310396), Haya Alsilani(2310473)  
+**Team:** Yara Alamoudi (2310396), Haya Alsilani (2310473)  
 **Instructor:** Dr. Anas Al-Tirawi | Fall 2026
 
 This project implements two ideas from the *Biometrics and Security* category with **OpenCV**:
@@ -31,6 +31,8 @@ Before/after screenshots are in `screenshots/`.
 ---
 
 ## How to run
+
+Datasets and the SFace model (too large for the repo) are attached to the [v1.0 release](https://github.com/YaraAlamoudi/face-auth-emotion-recognition/releases/tag/v1.0). 
 ```bash
 pip install -r requirements.txt          # Python 3.10-3.12 recommended
 python download_models.py                # YuNet + SFace from OpenCV Zoo

@@ -1,0 +1,24 @@
+{
+  "test_accuracy": 0.6100585121203678,
+  "epochs_run": 60,
+  "best_val_accuracy": 0.6108013987541199,
+  "params": 1767207,
+  "class_counts_train": {
+    "angry": 3611,
+    "disgust": 397,
+    "fear": 3668,
+    "happy": 6521,
+    "neutral": 4476,
+    "sad": 4344,
+    "surprise": 2822
+  },
+  "class_weights": {
+    "angry": 1.02223365114531,
+    "disgust": 9.297948902482908,
+    "fear": 1.0063483408630627,
+    "happy": 0.5660612964707429,
+    "neutral": 0.8246840291076216,
+    "sad": 0.8497434885556433,
+    "surprise": 1.3080388782018832
+  }
+}

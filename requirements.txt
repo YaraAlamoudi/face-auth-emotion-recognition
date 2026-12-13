@@ -1,0 +1,10 @@
+# Install with:  pip install -r requirements.txt
+# NOTE: install ONLY opencv-contrib-python (it already contains everything in
+# opencv-python plus cv2.face for the LBPH baseline). Having both installed
+# at the same time breaks cv2. If you have opencv-python, uninstall it first.
+opencv-contrib-python>=4.8
+numpy
+scikit-learn
+matplotlib
+tensorflow>=2.13
+kagglehub

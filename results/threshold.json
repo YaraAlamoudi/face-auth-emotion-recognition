@@ -1,0 +1,5 @@
+{
+  "threshold": 0.3424931333789825,
+  "best_accuracy_threshold": 0.33609999999999995,
+  "note": "live system uses the security threshold (FAR <= 0.1%)"
+}

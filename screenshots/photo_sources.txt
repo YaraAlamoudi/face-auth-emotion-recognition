@@ -1,0 +1,7 @@
+before_happy.jpg - https://unsplash.com/photos/smiling-woman-at-wooden-table-Ll9YOG20UFI
+before_surprise.jpg - https://unsplash.com/photos/a-woman-with-curly-hair-is-making-a-surprised-face-klKIQ9vu6mw
+before_sad.jpg - https://unsplash.com/photos/grayscale-photo-of-woman-wearing-collared-shirt-vCfxXxbQRX8
+before_angry.jpg - https://unsplash.com/photos/womans-face-photograph-txHP_Xkwjeo
+before_neutral.jpg - https://unsplash.com/photos/a-woman-in-a-green-shirt-posing-for-a-picture-uNaSs6pRzj4
+before_stranger.jpg - https://unsplash.com/photos/man-in-black-crew-neck-shirt-hr_feH2URs0
+before_group.jpg - https://unsplash.com/photos/two-women-smiling-in-forest-GDRGpYWNPZU

@@ -1,0 +1,33 @@
+{
+  "dataset": {
+    "people": 5749,
+    "images": 13233
+  },
+  "A_verification": {
+    "pairs": 6000,
+    "images_with_no_face_detected": 0,
+    "accuracy_10fold_mean": 0.9941666666666666,
+    "accuracy_10fold_std": 0.0020069324297987256,
+    "roc_auc": 0.9992156666666666,
+    "tuned_threshold": 0.33609999999999995,
+    "FAR_at_tuned": 0.0023333333333333335,
+    "FRR_at_tuned": 0.009333333333333334,
+    "opencv_default_threshold": 0.363,
+    "accuracy_at_default": 0.9936666666666667,
+    "FAR_at_default": 0.0006666666666666666,
+    "FRR_at_default": 0.012,
+    "security_threshold_FAR_0.1%": 0.3424931333789825,
+    "FAR_at_security": 0.001,
+    "FRR_at_security": 0.01,
+    "TAR_at_FAR_1%": 0.9923333333333333,
+    "TAR_at_FAR_0.1%": 0.99
+  },
+  "B_identification": {
+    "people": 62,
+    "train_images": 1497,
+    "test_images": 1526,
+    "sface_centroid_accuracy": 0.9980340760157274,
+    "lbph_accuracy": 0.6749672346002621,
+    "lbph_train_predict_seconds": 171.0
+  }
+}

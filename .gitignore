@@ -1,0 +1,14 @@
+# Large datasets: linked in README / uploaded as Release assets instead
+data/lfw/
+data/fer2013/
+
+# PRIVATE biometric data - never publish real users' faces or embeddings
+database/
+logs/
+
+# Python junk
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
